@@ -44,7 +44,7 @@ python -m streamlit run app.py
 自己紹介の部品をメイン画面に組み込み、
 プロフィールが表示されることを確認した。
 
-![課題71の実行結果](71/images/task71.png)
+![課題71の実行結果](images/task71.png)
 
 ### 学んだこと
 

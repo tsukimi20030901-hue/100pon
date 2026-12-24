@@ -115,7 +115,7 @@ st.title("Hello, Streamlit!")
 
 ブラウザ上に「Hello, Streamlit!」と表示されることを確認した。
 
-![課題70の実行結果](70/images/task70.png)
+![課題70の実行結果](images/task70.png)
 
 ### 学んだこと
 
